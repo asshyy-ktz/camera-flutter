@@ -11,15 +11,7 @@ gallery integration — built with **Clean Architecture** and **BLoC**.
 
 ---
 
-## Screenshots
 
-| Camera | Filters | Editor | Gallery |
-| :----: | :-----: | :----: | :-----: |
-| _placeholder_ | _placeholder_ | _placeholder_ | _placeholder_ |
-
-_(Add real screenshots to `docs/screenshots/` and update these links.)_
-
----
 
 ## Features
 
