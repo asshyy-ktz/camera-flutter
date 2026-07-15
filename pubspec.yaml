@@ -1,0 +1,45 @@
+name: camera_flutter
+description: A full-featured Flutter camera application with capture, video, filters, editing and gallery integration.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera & media
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+  image_cropper: ^8.0.2
+  photo_manager: ^3.2.0
+  video_player: ^2.9.2
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Routing & DI
+  go_router: ^14.2.7
+  get_it: ^7.7.0
+
+  # Files & image processing
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
